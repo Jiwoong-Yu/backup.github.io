@@ -1,3 +1,3 @@
-# JiwoongYu.github.io
+# Jiwoong-Yu.github.io
 
 ## Hi
